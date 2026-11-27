@@ -64,7 +64,7 @@
 ```text
 OS          → CachyOS
 DE          → KDE Plasma  (em transição)
-Próximo     → Noctalia + Quickshell
+Próximo     → Noctalia + Umbriel
 Origem      → Windows 11
 Paleta      → Rosé Pine · Gruvbox · Tokyo Night · Ayu · Catppuccin Latte
 ```
