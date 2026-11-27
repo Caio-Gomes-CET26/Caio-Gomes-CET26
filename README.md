@@ -68,7 +68,7 @@
 
 **🐧 Environment**
 
-<img src="https://img.shields.io/badge/CachyOS-f6c177?style=for-the-badge&logo=cachyos&logoColor=191724" alt="CachyOS"/><img src="https://img.shields.io/badge/KDE_Plasma-31748f?style=for-the-badge&logo=kde&logoColor=e0def4" alt="KDE Plasma"/><img src="https://img.shields.io/badge/Umbriel-eb6f92?style=for-the-badge&logoColor=191724" alt="Umbriel"/><img src="https://img.shields.io/badge/Noctalia-c4a7e7?style=for-the-badge&logoColor=191724" alt="Noctalia"/><img src="https://img.shields.io/badge/Quickshell-908caa?style=for-the-badge&logoColor=191724" alt="Quickshell"/>
+<img src="https://img.shields.io/badge/CachyOS-f6c177?style=for-the-badge&logo=cachyos&logoColor=191724" alt="CachyOS"/><img src="https://img.shields.io/badge/KDE_Plasma-31748f?style=for-the-badge&logo=kde&logoColor=e0def4" alt="KDE Plasma"/><img src="https://img.shields.io/badge/Umbriel-eb6f92?style=for-the-badge&logoColor=191724" alt="Umbriel"/><img src="https://img.shields.io/badge/Noctalia-c4a7e7?style=for-the-badge&logoColor=191724" alt="Noctalia"/><img src="https://img.shields.io/badge/Quickshell-9eb100?style=for-the-badge&logoColor=191724" alt="Quickshell"/>
 
 **🤖 AI assistants**
 
