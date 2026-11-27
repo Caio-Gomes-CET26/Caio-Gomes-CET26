@@ -20,7 +20,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=9CCFD8&center=true&vCenter=true&width=600&lines=%3E_sudo+pacman+-Syu;%3E_Caio+Gomes+%E2%98%AF+developer+in+training;%3E_C%23+%7C+HTML%2FCSS%2FJS+%7C+Kotlin;%3E_learning+Umbriel%2C+Noctalia+%26+Quickshell" alt="Typing SVG" />
   </picture>
 </div>
----
 
 <!-- ═══════════════ STACK ═══════════════ -->
 <div align="center">
