@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """
-Builds the Umbriel and Noctalia badges (SVG) with the official logo embedded.
+Builds the Umbriel, Noctalia and Quickshell badges (SVG) with the official logo embedded.
 
 1. Download the logos into assets/logos/:
      umbriel.svg       <- https://assets.noctalia.dev/?file=umbriel.svg
      noctalia-logo.svg <- https://assets.noctalia.dev/?file=noctalia-logo.svg
+     quickshell.svg    <- /usr/share/icons/hicolor/scalable/apps/org.quickshell.svg
+                          (installed with the quickshell package; copy and rename it)
 2. Run from the profile repo root:
      python3 assets/build-badges.py                 # logo recolored dark (#191724)
      python3 assets/build-badges.py --keep-colors   # keep the logo's own colors
-3. It writes assets/umbriel.svg and assets/noctalia.svg, used by the README.
+3. It writes assets/umbriel.svg, assets/noctalia.svg and assets/quickshell.svg.
 """
 import base64
 import re
@@ -23,6 +25,7 @@ DARK = "#191724"
 BADGES = [
     ("umbriel", "UMBRIEL", "#eb6f92", "logo/umbriel.svg"),
     ("noctalia", "NOCTALIA", "#c4a7e7", "logo/noctalia-logo.svg"),
+    ("quickshell", "QUICKSHELL", "#9eb100", "logo/quickshell.svg"),
 ]
 
 
