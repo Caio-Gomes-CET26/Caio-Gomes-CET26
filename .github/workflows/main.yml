@@ -1,0 +1,30 @@
+name: Gerar Badges
+
+on:
+  workflow_dispatch: # Permite rodar manualmente clicando num botão
+
+permissions:
+  contents: write # Permite que o script salve os arquivos gerados no repositório
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Rodar script
+        run: python3 assets/build-badges.py
+
+      - name: Salvar alterações no repositório
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add .
+          git commit -m "Atualizar badges" || exit 0
+          git push
