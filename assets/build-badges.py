@@ -21,8 +21,8 @@ DARK = "#191724"
 
 # (output name, label, background color, logo file)
 BADGES = [
-    ("umbriel", "UMBRIEL", "#eb6f92", "logos/umbriel.svg"),
-    ("noctalia", "NOCTALIA", "#c4a7e7", "logos/noctalia-logo.svg"),
+    ("umbriel", "UMBRIEL", "#eb6f92", "logo/umbriel.svg"),
+    ("noctalia", "NOCTALIA", "#c4a7e7", "logo/noctalia-logo.svg"),
 ]
 
 
