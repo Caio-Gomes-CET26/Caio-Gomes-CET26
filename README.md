@@ -64,7 +64,7 @@
 <!-- The 5 badge colors follow blue · pink · white · pink · blue. Only the attentive will notice 🩵 -->
 <img src="https://img.shields.io/badge/C%23-9ccfd8?style=for-the-badge&logo=csharp&logoColor=191724" alt="C#"/><img src="https://img.shields.io/badge/HTML5-ebbcba?style=for-the-badge&logo=html5&logoColor=191724" alt="HTML5"/><img src="https://img.shields.io/badge/JavaScript-e0def4?style=for-the-badge&logo=javascript&logoColor=191724" alt="JavaScript"/><img src="https://img.shields.io/badge/CSS3-ebbcba?style=for-the-badge&logo=css3&logoColor=191724" alt="CSS3"/><img src="https://img.shields.io/badge/Python-9ccfd8?style=for-the-badge&logo=python&logoColor=191724" alt="Python"/>
 <br>
-<img src="https://img.shields.io/badge/Kotlin-c4a7e7?style=for-the-badge&logo=kotlin&logoColor=191724" alt="Kotlin"/><img src="https://img.shields.io/badge/Jetpack_Compose-46d47f?style=for-the-badge&logo=jetpackcompose&logoColor=191724" alt="Jetpack Compose"/>
+<img src="https://img.shields.io/badge/Kotlin-b125ea?style=for-the-badge&logo=kotlin&logoColor=191724" alt="Kotlin"/><img src="https://img.shields.io/badge/Jetpack_Compose-46d47f?style=for-the-badge&logo=jetpackcompose&logoColor=191724" alt="Jetpack Compose"/>
 
 **🐧 Environment**
 
