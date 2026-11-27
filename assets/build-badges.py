@@ -27,10 +27,10 @@ KEEP_ALL = "--keep-colors" in sys.argv
 DARK = "#191724"
 
 BADGES = [
-    {"name": "umbriel", "label": "UMBRIEL", "bg": "#eb6f92",
-     "logo": "logo/umbriel.svg", "colors": None, "crop": None},
-    {"name": "noctalia", "label": "NOCTALIA", "bg": "#c4a7e7",
-     "logo": "logo/noctalia-logo.svg", "colors": None, "crop": None},
+     #{"name": "umbriel", "label": "UMBRIEL", "bg": "#eb6f92",
+     #"logo": "logo/umbriel.svg", "colors": None, "crop": None},
+     #{"name": "noctalia", "label": "NOCTALIA", "bg": "#c4a7e7",
+     #"logo": "logo/noctalia-logo.svg", "colors": None, "crop": None},
     # Quickshell's logo is a green square with a white gear: the square becomes the
     # badge background (disappears) and the gear turns dark, like the other badges.
     {"name": "quickshell", "label": "QUICKSHELL", "bg": "#9eb100",
