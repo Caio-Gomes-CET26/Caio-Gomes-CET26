@@ -15,9 +15,9 @@
 <!-- ═══════════════ TYPING ═══════════════ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=9CCFD8&center=true&vCenter=true&width=600&lines=%3E_sudo+pacman+-Syu;%3E_Caio+Gomes+%E2%98%AF+developer+in+training;%3E_C%23+%7C+HTML%2FCSS%2FJS+%7C+Kotlin;%3E_learning+Quickshell+%26+Noctalia" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=56949F&center=true&vCenter=true&width=600&lines=%3E_sudo+pacman+-Syu;%3E_Caio+Gomes+%E2%98%AF+developer+in+training;%3E_C%23+%7C+HTML%2FCSS%2FJS+%7C+Kotlin;%3E_learning+Quickshell+%26+Noctalia" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=9CCFD8&center=true&vCenter=true&width=600&lines=%3E_sudo+pacman+-Syu;%3E_Caio+Gomes+%E2%98%AF+developer+in+training;%3E_C%23+%7C+HTML%2FCSS%2FJS+%7C+Kotlin;%3E_learning+Quickshell+%26+Noctalia" alt="Typing SVG" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=9CCFD8&center=true&vCenter=true&width=600&lines=%3E_sudo+pacman+-Syu;%3E_Caio+Gomes+%E2%98%AF+developer+in+training;%3E_C%23+%7C+HTML%2FCSS%2FJS+%7C+Kotlin;%3E_learning+Umbriel%2C+Noctalia+%26+Quickshell" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=56949F&center=true&vCenter=true&width=600&lines=%3E_sudo+pacman+-Syu;%3E_Caio+Gomes+%E2%98%AF+developer+in+training;%3E_C%23+%7C+HTML%2FCSS%2FJS+%7C+Kotlin;%3E_learning+Umbriel%2C+Noctalia+%26+Quickshell" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=9CCFD8&center=true&vCenter=true&width=600&lines=%3E_sudo+pacman+-Syu;%3E_Caio+Gomes+%E2%98%AF+developer+in+training;%3E_C%23+%7C+HTML%2FCSS%2FJS+%7C+Kotlin;%3E_learning+Umbriel%2C+Noctalia+%26+Quickshell" alt="Typing SVG" />
   </picture>
 </div>
 
@@ -45,7 +45,7 @@
 
 **🌱 A aprender agora**
 
-- 🐚 **Quickshell** e **Noctalia**, para montar o meu próprio shell no Wayland
+- 🐚 **Umbriel**, **Noctalia** e **Quickshell**, para montar o meu próprio desktop no Wayland
 - 🔷 Aprofundar em **C#**
 - 📱 Evoluir em **Kotlin + Jetpack Compose**
 - 🌐 Projetos com **HTML / CSS / JS**
@@ -68,7 +68,7 @@
 
 **🐧 Environment**
 
-<img src="https://img.shields.io/badge/CachyOS-f6c177?style=for-the-badge&logo=cachyos&logoColor=191724" alt="CachyOS"/><img src="https://img.shields.io/badge/KDE_Plasma-f6c177?style=for-the-badge&logo=kde&logoColor=191724" alt="KDE Plasma"/><img src="https://img.shields.io/badge/Quickshell-eb6f92?style=for-the-badge&logoColor=191724" alt="Quickshell"/><img src="https://img.shields.io/badge/Noctalia-eb6f92?style=for-the-badge&logoColor=191724" alt="Noctalia"/>
+<img src="https://img.shields.io/badge/CachyOS-f6c177?style=for-the-badge&logo=cachyos&logoColor=191724" alt="CachyOS"/><img src="https://img.shields.io/badge/KDE_Plasma-31748f?style=for-the-badge&logo=kde&logoColor=e0def4" alt="KDE Plasma"/><img src="https://img.shields.io/badge/Umbriel-eb6f92?style=for-the-badge&logoColor=191724" alt="Umbriel"/><img src="https://img.shields.io/badge/Noctalia-c4a7e7?style=for-the-badge&logoColor=191724" alt="Noctalia"/><img src="https://img.shields.io/badge/Quickshell-908caa?style=for-the-badge&logoColor=191724" alt="Quickshell"/>
 
 **🤖 AI assistants**
 
@@ -90,10 +90,15 @@
 ```text
 OS          → CachyOS
 DE          → KDE Plasma  (transitioning)
-Next        → Noctalia + Quickshell
+Next        → Umbriel (compositor) + Noctalia (shell)
+Config      → TOML (Umbriel) · QML (Quickshell)
 Coming from → Windows 11
 Palettes    → Rosé Pine · Gruvbox · Tokyo Night · Ayu · Catppuccin Latte
 ```
+
+<!-- Uncomment after creating the repo:
+<div align="center"><a href="https://github.com/Caio-Gomes-CET26/dotfiles">📁 dotfiles</a></div>
+-->
 
 ---
 
@@ -104,7 +109,7 @@ Palettes    → Rosé Pine · Gruvbox · Tokyo Night · Ayu · Catppuccin Latte
 
 </div>
 
-- 🐚 **Quickshell** and **Noctalia**, to build my own Wayland shell
+- 🐚 **Umbriel**, **Noctalia** and **Quickshell**, to build my own Wayland desktop
 - 🔷 Going deeper into **C#**
 - 📱 Leveling up **Kotlin + Jetpack Compose**
 - 🌐 Projects with **HTML / CSS / JS**
